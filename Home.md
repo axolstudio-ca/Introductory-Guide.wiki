@@ -1,6 +1,6 @@
 Welcome to the Guide wiki!
 
-This Wiki is meant to be an introduction to the process of designing a keyboard case. This meant to be a taste of what designing a keyboard is like, rather than a be-all-end-all guide. There may be things in this guide that you disagree with however this is what I consider to be the introduction to design. I have written this as sort of a starting point for new and upcoming designers to start and get a taste of designing their very first board.
+This Wiki is a guide to introduce those to the world of keyboard designing. While there are many resources online, there is very rarely a full source consolidating the entire process. The aim of this guide is to provide a starting ground to those that want to learn how to design keyboards and provide other general information. This guide is not a definitive be all end all guide, rather just a starting point for those who want to learn how to make a keyboard from scratch.
 
 This guide will cover:
 - Basic general information on case design
