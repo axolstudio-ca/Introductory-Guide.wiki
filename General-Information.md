@@ -1,0 +1,1 @@
+When designing anything that is physical and materialistic, there are physical constraints on that object. If you already have a general understanding of keyboards/CNC machining and are not interested in reading please feel free to skip ahead to the guide.## # 
